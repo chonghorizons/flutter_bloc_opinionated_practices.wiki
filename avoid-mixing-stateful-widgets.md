@@ -39,13 +39,16 @@ class AddEditScreen extends StatefulWidget { // This is the older version
 
 
 ## Advantages
-* Blocs are based on StatefulWidget (confirmed) but automatically have helpful methods dealing with the lifecycle.
-* If you mix blocs and StatefulWidgets, it's easir to get confused or have things that are hard to debug.
+* Blocs are based on ~~StatefulWidget~~ Provider and have helpful methods dealing with the widget ~~lifecycle~~ build process. Provider doesn't use StatefulWidgets, instead using [a pattern similar to InheritedWidget](https://github.com/rrousselGit/provider/blob/85305b97f712e5ecb6f635885d6e049cbae45b74/README.md#:~:text=A%20wrapper%20around%20InheritedWidget%20to%20make%20them%20easier%20to%20use%20and%20more%20reusable.) where props are passed down.
+* Using blocs, you bypass all the issues of StatefulWidgets. But you also bypass the benefits of Stateful Widgets.
+  * Bloc, Provider, and [InheritedWidgets](https://api.flutter.dev/flutter/widgets/InheritedWidget-class.html) all share simpler lifecycles and approach to state.
+* If you mix blocs and StatefulWidgets, it's easier to get confused or have things that are hard to debug.
   * See https://github.com/felangel/bloc/issues/3008#issuecomment-989285403
   * See https://github.com/felangel/bloc/issues/2938#issuecomment-993019163
 
 ## Disadvantages
 * Sometimes it may be unavoidable or advantageous to use a StatefulWidget. For example, I'm not aware of blocs being used for `Animations` and controlling tickers.
+* It you're already familiar with StatefulWidgets, that will be easier for you to use.
 
 ## Votes
 @chonghorizons recommends this 80-95% of the time. Sticking with one state management makes it easier.
