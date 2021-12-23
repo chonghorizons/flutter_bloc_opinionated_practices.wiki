@@ -19,6 +19,7 @@ This wiki allows anyone to edit.
 ```
 ## The Practice
 ## Rationale
+## Examples
 ## Advantages
 ## Disadvantages
 ## Votes
