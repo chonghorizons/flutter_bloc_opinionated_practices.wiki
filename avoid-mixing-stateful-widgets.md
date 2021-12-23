@@ -48,6 +48,7 @@ class AddEditScreen extends StatefulWidget { // This is the older version
 
 ## Disadvantages
 * Sometimes it may be unavoidable or advantageous to use a StatefulWidget. For example, I'm not aware of blocs being used for `Animations` and controlling tickers.
+* Even without stateful widgets, rebuilding behavior can be tricky. Using const isn't a guarantee that widgets won't rebuild. See https://stackoverflow.com/a/56666801/233382
 * It you're already familiar with StatefulWidgets, that will be easier for you to use.
 
 ## Votes
