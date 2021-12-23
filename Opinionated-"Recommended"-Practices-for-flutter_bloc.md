@@ -3,9 +3,9 @@ This relates to the flutter_bloc package on https://bloclibrary.dev/#/ and at pu
 
 flutter_bloc is [very flexible by design](#Flexible). You don't have to do things a certain way.
 
-But, if you are new to flutter_bloc, then it might help to follow some opinionated practices (AKA guidelines). Then, when you know the reason for the guidelines, you can break the rules.
+But, if you are new to flutter_bloc, then it might help to read some opinionated practices (AKA guidelines). More importantly, understand the "why". Then, when you know the reason for the guidelines, you can break the rules.
 
-Most of these rules link to questions/mistakes we've seen in the discord channel of the issues in the bloc github site.
+Most of these rules link to questions/mistakes I or we have seen in the discord channel or the issues in the bloc github site.
 
 ## Rules / Guidelines
 So here are some "rules" / opinionated-practices / guidelines:
