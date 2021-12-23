@@ -1,4 +1,4 @@
-## The practices
+## The practice
 ## Rationale
 ## Advantages
 ## Disadvantages
