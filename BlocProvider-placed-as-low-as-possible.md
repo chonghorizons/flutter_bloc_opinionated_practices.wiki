@@ -23,9 +23,9 @@ Better practice:
 * Put the BlocProvider as low as it can go.
 
 ### Multiple instances of a bloc
-* It can't go right at the top, because you have multiple.
+* It can't go right at the top, because you have multiple blocs.
 * It will probably go in some list, e.g. a ListView. Each item might have its own bloc.
-* It will be built until it is used.
+* It will be built when it is used.
 
 
 ## Examples
