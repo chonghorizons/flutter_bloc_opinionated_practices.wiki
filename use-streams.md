@@ -21,8 +21,10 @@ You might also compare the older [fetch version of the tutorial](https://github.
 
 ## Advantages
 * Streams/subscriptions are increasingly supported by database providers
-* When Google [introduced the bloc pattern in 2018](https://youtu.be/RS36gBEp8OI?t=1095), it talked about sinks and streams as an essential component.
-* Streams help keep things "in sync" across multiple devices/users/istances.
+* When Google [introduced the bloc pattern in 2018](https://youtu.be/RS36gBEp8OI?t=1095), it talked about sinks and streams-to-the-UI as an essential component to making your UI reactive.
+  * <img src="https://koenig-media.raywenderlich.com/uploads/2020/08/04-BLoC-diagram-1.png" alt="Bloc Diagram, Sinks and Streams" width="400"/>
+  * flutter_bloc doesn't force you to use sinks as the incoming data, but doing so gives the advantages listed here.
+* Streams help keep things "in sync" across multiple devices/users/instances.
 * People familiar with streams find them easier to debug. Less special cases to write custom logic for.
 * Async might be snappier for the UI/feel of your application
 * Simpler logic
