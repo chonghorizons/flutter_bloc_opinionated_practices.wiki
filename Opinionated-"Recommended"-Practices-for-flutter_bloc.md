@@ -20,6 +20,9 @@ So here are some "rules" / opinionated-practices / guidelines:
 * [bloc never directly calls data layer API (e.g. database)](no-direct-API-calls)
 * [BlocBuilders should be as low as possible.](blocbuilders-as-low-as-possible)
 
+## Gotchas
+* [[Navigation runs multiple times in BlocListener]]
+
 
 
 ## Flexible
