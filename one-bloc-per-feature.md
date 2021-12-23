@@ -22,6 +22,8 @@ See how the flutter_todos example uses separate blocs for:
 
 This is [discussed here](https://github.com/felangel/bloc/blob/593693be6021e35ec1df5cc59cb9381a206f5e84/docs/fluttertodostutorial.md#widget-tree).
 
+TODO: Add a simple example of before and after code. Before is a bloc with multiple features. After is split up into multiple blocs.
+
 ## Advantages
 
 * Code is more modular
