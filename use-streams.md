@@ -4,7 +4,12 @@ Use Streams. Don't use Fetch patterns.
 ## Rationale
 Streams have a subscription model where the bloc gets notified. The bloc doesn't have to constantly poll the data provider to see if there are updates.
 
-See https://github.com/felangel/bloc/blob/593693be6021e35ec1df5cc59cb9381a206f5e84/docs/fluttertodostutorial.md#stream-vs-fetch
+In a [todo list app](https://github.com/felangel/bloc/blob/593693be6021e35ec1df5cc59cb9381a206f5e84/docs/fluttertodostutorial.md#stream-vs-fetch), this might be true:
+
+> [a] limitation [of fetch] is that `loadTodos` is a one-time delivery of data. `loadToDos` is not a Stream. The app must ask for updates. 
+<br> This is okay if an app is for a single-user, on a single device, and not connected to the cloud. However, many modern apps allow
+> - one user signed in on multiple devices at once
+> - multiple users adding to the same data repository (like a group todo-list)
 
 Note: The "fetch" vs "stream" terminology is not universal. For example, Firebase calls fetching [getting data once](https://firebase.google.com/docs/firestore/query-data/get-data) and calls subscribing [listen for realtime-updates](https://firebase.google.com/docs/firestore/query-data/listen).
 
@@ -16,6 +21,7 @@ You might also compare the older [fetch version of the tutorial](https://github.
 
 ## Advantages
 * Streams/subscriptions are increasingly supported by database providers
+* When Google [introduced the bloc pattern in 2018](https://youtu.be/RS36gBEp8OI?t=1095), it talked about sinks and streams as an essential component.
 * Streams help keep things "in sync" across multiple devices/users/istances.
 * People familiar with streams find them easier to debug. Less special cases to write custom logic for.
 * Async might be snappier for the UI/feel of your application
