@@ -18,6 +18,7 @@ So here are some "rules" / opinionated-practices / guidelines:
 * [Avoid mixing StatefulWidgets and bloc because of unexpected behavior.](avoid-mixing-stateful-widgets)
 * [use RepositoryProvider; bloc communicates via  RepositoryProvider to get/set data](use-respository-provider)
 * [bloc never directly calls data layer API (e.g. database)](no-direct-API-calls)
+* [BlocBuilders should be as low as possible.](blocbuilders-as-low-as-possible)
 
 
 
