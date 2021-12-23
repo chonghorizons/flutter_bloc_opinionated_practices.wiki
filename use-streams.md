@@ -1,5 +1,6 @@
 ## The Practice
 Use Streams. Don't use Fetch patterns.
+AKA: use Streams in bloc, even if the the underlying API uses a fetching pattern.
 
 ## Rationale
 Streams have a subscription model where the bloc gets notified. The bloc doesn't have to constantly poll the data provider to see if there are updates.
