@@ -24,7 +24,7 @@ So here are some "rules" / opinionated-practices / guidelines:
 
 ## Flexible
 
-At Felix Angelov [wrote](https://discord.com/channels/649708778631200778/916686467147915296/923261567380897834) on the Discord channel:
+Felix Angelov [wrote](https://discord.com/channels/649708778631200778/916686467147915296/923261567380897834) on the Discord channel:
 > The trick is most of the items you listed (especially those related to architectural decisions) are just recommendations. There isn't one "right" way when it comes to structuring your application architecture imo. <br>
 > My goal with the documentation was to educate developers on the tool and provide them the information to make their own informed decisions when it comes to building applications. <br>
 > I definitely agree there's lots of room for improvement but I don't think we'd want to tell developers they have to do things a certain way in many cases.
