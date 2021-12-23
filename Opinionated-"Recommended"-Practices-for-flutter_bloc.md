@@ -12,11 +12,11 @@ So here are some "rules" / opinionated-practices / guidelines:
 
 * [one bloc per feature](one-bloc-per-feature)
 * [blocProvider placed as low in the widget tree as possible.](blocProvider-placed-as-low-as-possible)
-* [don't send events to bloc in widget builds because they may run once or twice or unexpectedly. Only UI triggered by UI events.](dont-send-events-in-widget-builds)
+* [don't send events to bloc in widget builds because they may run once or twice or unexpectedly. Send events on UI-triggered interactions.](dont-send-events-in-widget-builds)
 * [don't use BlocConsumer unless BlocProvider and BlocListener won't work.](avoid-blocconsumer)
-* [use Streams in bloc, even if the the underlying API is uses a fetching pattern.](use-streams)
+* [use Streams in bloc, even if the the underlying API uses a fetching pattern.](use-streams)
 * [Avoid mixing StatefulWidgets and bloc because of unexpected behavior.](avoid-mixing-stateful-widgets)
-* [use RepositoryProvider; bloc communicates via  RepositoryProvider to get/set data](use-respository-provider)
+* [use RepositoryProvider; bloc communicates via  RepositoryProvider to get/set data](use-repository-provider)
 * [bloc never directly calls data layer API (e.g. database)](no-direct-API-calls)
 * [BlocBuilders should be as low as possible.](blocbuilders-as-low-as-possible)
 
