@@ -9,9 +9,9 @@ Blocs aren't just for state management.
 
 It's tempting to have one bloc capture all the state for many features. This can make it hard to debug and maintain.
 
-!> Tip: If you have 3 or fewer highly-related features on a model, you might use one bloc for all 3. But, if you have 20 different features for a model, each having 5-10 different events, that bloc will get very large and hard to maintain.
+> Tip: If you have 3 or fewer highly-related features on a model, you might use one bloc for all 3. But, if you have 20 different features for a model, each having 5-10 different events, that bloc will get very large and hard to maintain.
 
-!> Tip: If blocs need to share some common state, consider using a common [RepositoryProvider](use-respository-provider)
+> Tip: If blocs need to share some common state, consider using a common [RepositoryProvider](use-respository-provider)
 
 ## Examples
 See how the flutter_todos example uses separate blocs for:
