@@ -1,6 +1,8 @@
 ## The Practice
 BlocProvider placed as low as possible in the widget tree.
+AKA: Put blocs as low as possible.
 AKA: Don't put BlocProvider at the top of your app.
+
 
 ## Rationale
 
@@ -45,6 +47,7 @@ NEEDED: Example of multiple instances of the same bloc.
 
 ## Votes
 * @chonghorizons recommends this 50% of the time. When you are starting, it can be fine to put your BlocProvider at the top. You can always refactor later to move it as low as it can go.
+* VGV has a style guide that says to put blocs as low as possible except `Navigation/Routing` and `auth` and `blocs that feed state related to the root widget`. See list item #4 here: https://github.com/felangel/bloc/pull/2859#issuecomment-1004018783
 
 ## Related
 [[blocbuilders-as-low-as-possible]]
