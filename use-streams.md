@@ -36,7 +36,8 @@ You might also compare the older [fetch version of the tutorial](https://github.
 
 ## Disadvantages
 * If you are already using a fetch model, converting to stream might be time consuming.
-* If you only know the fetch model, 
+* It is overkill if your data updates infrequently and there isn't a big issue if the data is stale. E.g. for blog posts that don't change often. One reload on app restart is probably(???) fine.
+* The fetch model is more common and was maybe dominant prior to the mid-2010s. Basically, everyone learned "sync" programming first. And "async" is something they learned later. Async can also be harder to debug. Fewer programmers know it, and it is easier to do poorly and by accident.
 
 ### Mixed
 * If done poorly, streams may be more expensive if you are charged per call/ per update. But fetch can also be more expensively if done poorly. For example: see the [firebase video](https://firebase.google.com/docs/firestore/pricing) on pricing.
