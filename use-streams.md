@@ -46,4 +46,4 @@ You might also compare the older [fetch version of the tutorial](https://github.
 @chonghorizons recommends this about 70% of the time. If you app has any user-to-user interactions streams are 100% recommended. But, if the model is only interacted with by one person in the app, a stream model will work, but a fetch model is okay. Be aware that even apps that have a single user *might* have the same user on multiple devices or browser screens. If you want all instances to be in sync, use streams.
 
 ## Related
-Streams work well with Repositories. See [[use-respository-provider]]
+Streams work well with Repositories. See [[use-repository-provider]]
